@@ -44,7 +44,7 @@ namespace GenshinImpactMovementSystem
         {
             base.Exit();
 
-            StopAnimation(stateMachine.Player.AnimationData.IdleParameterHash);
+            StopAnimation(stateMachine.Player.AnimationData.DashParameterHash);
 
             SetBaseRotationData();
         }
@@ -120,19 +120,19 @@ namespace GenshinImpactMovementSystem
         {
             base.AddInputActionsCallbacks();
 
-            stateMachine.Player.Input.PlayerActions.Movement.performed += OnMovementPerformed;
+            stateMachine.Player.Input.PlayerActions.Movement.performed += OnDashMovementPerformed;
         }
 
         protected override void RemoveInputActionsCallbacks()
         {
             base.RemoveInputActionsCallbacks();
 
-            stateMachine.Player.Input.PlayerActions.Movement.performed -= OnMovementPerformed;
+            stateMachine.Player.Input.PlayerActions.Movement.performed -= OnDashMovementPerformed;
         }
         #endregion
 
         #region Input Methods
-        private void OnMovementPerformed(InputAction.CallbackContext context)
+        private void OnDashMovementPerformed(InputAction.CallbackContext context)
         {
             shouldKeepRotating = true;
         }
