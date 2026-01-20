@@ -1098,6 +1098,9 @@ MonoBehaviour:
   activeSpirit: {fileID: 0}
   modeController: {fileID: 0}
   stats: {fileID: 0}
+  inventory: {fileID: 0}
+  misuseTimeLimit: 3
+  covenantUsedCorrectly: 0
 --- !u!114 &284552463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1755,7 +1758,6 @@ GameObject:
   - component: {fileID: 448580579}
   - component: {fileID: 448580583}
   - component: {fileID: 448580578}
-  - component: {fileID: 448580585}
   - component: {fileID: 448580584}
   - component: {fileID: 448580586}
   m_Layer: 0
@@ -1906,20 +1908,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: {fileID: 448580578}
-  state: {fileID: 448580585}
---- !u!114 &448580585
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 448580577}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 782dd7a22e52fa54d8e0e1e963cc5d7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  currentState: 0
+  spirit: {fileID: 448580586}
 --- !u!114 &448580586
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1948,7 +1937,6 @@ GameObject:
   - component: {fileID: 500152797}
   - component: {fileID: 500152796}
   - component: {fileID: 500152795}
-  - component: {fileID: 500152794}
   - component: {fileID: 500152793}
   - component: {fileID: 500152792}
   m_Layer: 0
@@ -2000,20 +1988,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: {fileID: 500152795}
-  state: {fileID: 500152794}
---- !u!114 &500152794
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 500152790}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 782dd7a22e52fa54d8e0e1e963cc5d7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  currentState: 0
+  spirit: {fileID: 500152792}
 --- !u!114 &500152795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4816,7 +4791,6 @@ GameObject:
   - component: {fileID: 1284691465}
   - component: {fileID: 1284691464}
   - component: {fileID: 1284691463}
-  - component: {fileID: 1284691462}
   - component: {fileID: 1284691461}
   - component: {fileID: 1284691460}
   m_Layer: 0
@@ -4868,20 +4842,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: {fileID: 1284691463}
-  state: {fileID: 1284691462}
---- !u!114 &1284691462
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1284691458}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 782dd7a22e52fa54d8e0e1e963cc5d7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  currentState: 0
+  spirit: {fileID: 1284691460}
 --- !u!114 &1284691463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6666,6 +6627,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af5c74faf9dcbb74e868fd86e7f56de6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  covenantController: {fileID: 284552462}
   damage: 1
 --- !u!135 &1576058117
 SphereCollider:

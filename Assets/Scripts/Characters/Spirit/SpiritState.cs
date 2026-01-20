@@ -4,20 +4,12 @@ using UnityEngine;
 
 namespace GenshinImpactMovementSystem
 {
-    public class SpiritState : MonoBehaviour
+    public enum SpiritState
     {
-        public enum State
-        {
-            Wild,
-            Captured
-        }
-
-        public State currentState = State.Wild;
-
-        public void Capture()
-        {
-            currentState = State.Captured;
-            Debug.Log("Spirit captured");
-        }
+        Wild,
+        Captured,
+        Covenant,
+        Fused,
+        Departed
     }
 }

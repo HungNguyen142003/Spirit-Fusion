@@ -12,5 +12,13 @@ namespace GenshinImpactMovementSystem
 
         [Range(0, 100)]
         public int trust = 50;
+
+        public SpiritState state = SpiritState.Wild;
+
+        public void ChangeTrust(int amount)
+        {
+            trust += amount;
+            trust = Mathf.Clamp(trust, 0, 100);
+        }
     }
 }

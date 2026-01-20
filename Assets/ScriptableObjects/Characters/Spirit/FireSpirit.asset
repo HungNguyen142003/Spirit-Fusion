@@ -15,3 +15,4 @@ MonoBehaviour:
   spiritName: FireSpirit
   maxHP: 3
   trust: 29
+  state: 0

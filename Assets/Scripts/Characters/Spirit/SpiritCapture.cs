@@ -7,24 +7,23 @@ namespace GenshinImpactMovementSystem
     public class SpiritCapture : MonoBehaviour
     {
         [SerializeField] private SpiritHealth health;
-        [SerializeField] private SpiritState state;
+        [SerializeField] private Spirit spirit;
 
         private void Awake()
         {
             health = GetComponent<SpiritHealth>();
-            state = GetComponent<SpiritState>();
+            spirit = GetComponent<Spirit>();
         }
 
         public bool CanBeCaptured()
         {
-            return health.IsDefeated && state.currentState == SpiritState.State.Wild;
+            return health.IsDefeated && spirit.Data.state == SpiritState.Wild;
         }
 
         public void Capture()
         {
             if (!CanBeCaptured()) return;
-
-            state.Capture();
+            spirit.Data.state = SpiritState.Captured;
             gameObject.SetActive(false);
         }
     }

@@ -6,6 +6,7 @@ namespace GenshinImpactMovementSystem
 
     public class PlayerAttackTrigger : MonoBehaviour
     {
+        [SerializeField] private CovenantController covenantController;
         public int damage = 1;
         private bool attackThisFrame;
 
@@ -22,6 +23,7 @@ namespace GenshinImpactMovementSystem
             if (spirit == null) return;
 
             spirit.TakeDamage(damage);
+            covenantController.covenantUsedCorrectly = true;
             attackThisFrame = false;
         }
     }

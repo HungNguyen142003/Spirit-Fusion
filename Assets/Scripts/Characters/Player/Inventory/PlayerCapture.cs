@@ -23,6 +23,7 @@ namespace GenshinImpactMovementSystem
 
             if (Input.GetKeyDown(KeyCode.E))
             {
+                Debug.Log("vao1");
                 inventory.AddSpirit(spirit);
                 spiritCapture.Capture();
             }

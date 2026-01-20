@@ -26,8 +26,19 @@ namespace GenshinImpactMovementSystem
 
         public void AddSpirit(Spirit spirit)
         {
+            if (spirit.Data.state == SpiritState.Departed) return;
+
             ownedSpirits.Add(spirit);
-            Debug.Log("Captured: " + spirit.Data.spiritName);
+        }
+
+        public void RemoveSpirit(Spirit spirit)
+        {
+            if (!ownedSpirits.Contains(spirit))
+                return;
+
+            ownedSpirits.Remove(spirit);
+
+            Debug.Log("Spirit departed: " + spirit.Data.spiritName);
         }
     }
 }
