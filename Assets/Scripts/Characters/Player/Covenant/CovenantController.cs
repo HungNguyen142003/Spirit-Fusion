@@ -83,6 +83,8 @@ namespace GenshinImpactMovementSystem
 
             spirit.Data.state = SpiritState.Departed;
 
+            modeController.ExitCovenant();
+
             inventory.RemoveSpirit(spirit);
             activeSpirit = null;
 

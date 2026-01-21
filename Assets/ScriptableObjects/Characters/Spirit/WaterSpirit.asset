@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spiritName: WaterSpirit
   maxHP: 3
-  trust: 50
+  trust: 62
   state: 0

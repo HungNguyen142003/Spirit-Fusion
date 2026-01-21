@@ -19,6 +19,11 @@ namespace GenshinImpactMovementSystem
             currentMode = PlayerMode.Normal;
             Debug.Log("Exit Covenant Mode");
         }
+
+        public bool IsInCovenant()
+        {
+            return currentMode == PlayerMode.Covenant;
+        }
     }
 
 }
