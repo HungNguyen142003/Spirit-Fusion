@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spiritName: DarkSpirit
   maxHP: 3
-  trust: 83
-  state: 0
+  trust: 63
+  state: 1

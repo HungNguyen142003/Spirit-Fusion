@@ -62,7 +62,7 @@ namespace GenshinImpactMovementSystem
         private void SpiritDisapproves(Spirit spirit)
         {
             spirit.Data.ChangeTrust(-10);
-            CheckSpiritDeparture(spirit);
+            //CheckSpiritDeparture(spirit);
 
             Debug.Log("Spirit disapproves");
             Debug.Log("Trust now: " + spirit.Data.trust);
